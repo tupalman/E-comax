@@ -1,2 +1,2 @@
-# E-comax
+# eCommax
 Collaborated Project on PHP
